@@ -23,4 +23,4 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=Edwardd-Dev&icon=0&color=4)](https://visitcount.itsvg.in)
 ### Social Media
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edwaardd7/?igsh=Nml2eG9udHk2Mjg4#)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/eduarddgomes/)
